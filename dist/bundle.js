@@ -1,0 +1,1 @@
+(()=>{"use strict";document.getElementById("button").addEventListener("click",()=>{document.getElementById("result").innerHTML="Sum of 4 & 5 is: 9"})})();
